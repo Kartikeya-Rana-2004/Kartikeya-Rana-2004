@@ -1,71 +1,32 @@
-# Hi, I'm Kartikeya Rana 👋
+# Hi, I'm Kartikeya Rana
 
-<div align="center">
+I'm a data engineer finishing Applied Data Science at Penn State. I graduate in December 2026 and can start full-time in January 2027.
 
-### Data Engineer & Distributed Systems Specialist
-**Applied Data Science Senior at Penn State University** *(Graduating Dec 2026 • Available Full-Time Jan 2027)*  
-*Specializing in Medallion Lakehouses, Change Data Capture (CDC), High-Throughput Ingestion, and ML Systems.*
+**[See my work in your browser](https://kartikeya-rana-2004.github.io/engineering-portfolio/)** · [LinkedIn](https://linkedin.com/in/kartikeyarana2004) · [kartikeyarana2004@gmail.com](mailto:kartikeyarana2004@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-kartikeyarana2004-0077b5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/kartikeyarana2004)
-[![Portfolio](https://img.shields.io/badge/Engineering%20Portfolio-Live%20Showcase-00d4ff?style=for-the-badge&logo=google-chrome)](https://kartikeya-rana-2004.github.io/engineering-portfolio/)
-[![Email](https://img.shields.io/badge/Email-kartikeyarana2004%40gmail.com-ea4335?style=for-the-badge&logo=gmail)](mailto:kartikeyarana2004@gmail.com)
-[![Location](https://img.shields.io/badge/Location-State%20College%2C%20PA-purple?style=for-the-badge&logo=google-maps)](https://maps.google.com)
+## Projects
 
-</div>
+| Project | What it does | Result |
+| :--- | :--- | :--- |
+| [Data engineering portfolio](https://kartikeya-rana-2004.github.io/engineering-portfolio/) ([code](https://github.com/Kartikeya-Rana-2004/engineering-portfolio)) | Five Python systems that handle repeated files, broken rows and crashes | Loaded 12,000 real New York City requests, rejected 2 bad ones, and changed nothing when the file was loaded again |
+| [TrueCost](https://kartikeya-rana-2004.github.io/TrueCost/) ([code](https://github.com/Kartikeya-Rana-2004/TrueCost)) | Predicts how many tokens an AI agent will use, and sets a budget before it runs | 95.33% of 1,800 test runs stayed within budget. Average miss: 324 tokens |
+| [California house prices](https://kartikeya-rana-2004.github.io/House-Price-prediction-model/) ([code](https://github.com/Kartikeya-Rana-2004/House-Price-prediction-model)) | Estimates 1990 house values with a model that runs in your browser | R² 0.83 on a 20% test split |
+| [AdventureWorks sales](https://kartikeya-rana-2004.github.io/Adventure-works-dataset-project/) ([code](https://github.com/Kartikeya-Rana-2004/Adventure-works-dataset-project)) | Data Factory, PySpark and dbt code, with a sales dashboard | $24.9M of sample sales across 25,164 orders |
+| [Forecasting a random walk](https://kartikeya-rana-2004.github.io/market-trend-forecast/) ([code](https://github.com/Kartikeya-Rana-2004/market-trend-forecast)) | Tests ARIMA models on a simulated share price | 20 models, and none clearly beats a simple guess |
 
----
+## Experience
 
-## 🚀 Live Interactive Deployments & Systems
+- **Data Science Intern, Fornax:** automated more than 15 production KPI pipelines and added schema checks across more than 30 tables. Reporting got 60% faster and saved 12 engineering hours a week.
+- **Capstone project lead, TrueCost:** coordinated a 12,000-run experiment on Penn State's Roar supercomputer to predict token use by local AI agents.
+- **Cluster computing on Roar:** grouped network scanner data with PySpark (k = 200, 130 features, PCA), and fixed out-of-memory failures with checkpointing and selective caching.
 
-Recruiters and engineering leads can explore my systems **live in-browser** (zero installation required):
+## Tools
 
-| Project | Live Web Application | Core Architecture & Stack | Key Quantified Outcome |
-| :--- | :--- | :--- | :--- |
-| **Distributed Systems Portfolio** | [**Live Systems Hub ↗**](https://kartikeya-rana-2004.github.io/engineering-portfolio/) | Python 3.11, SQLite ACID, Outbox CDC, EventBridge, Lambda, Athena | **0.00% Data Loss**, 63/63 Unit Tests Passing, <10ms P99 Latency |
-| **Financial Trend Forecasting Engine** | [**Live Forecasting App ↗**](https://kartikeya-rana-2004.github.io/market-trend-forecast/) | Medallion Ingestion, Statsmodels, ARIMA/SARIMA, ADF Stationarity | **15.4% RMSE Reduction**, $p < 0.001$ Stationarity Confirmed |
-| **Azure Medallion Lakehouse** | [**Executive Analytics Dashboard ↗**](https://kartikeya-rana-2004.github.io/Adventure-works-dataset-project/) | Databricks PySpark, ADLS Gen2, dbt SCD Type 2, Synapse | **$24.9M DW Reconciled**, 28/28 dbt Data Quality Tests Passing |
-| **TrueCost: AI Agent Budget Predictor** | [**Live Budget Playground ↗**](https://kartikeya-rana-2004.github.io/TrueCost/) | Penn State Roar Supercomputer, Slurm, HistGradientBoosting, Ollama | **95.33% Calibrated Coverage**, MAE: 323 Tokens on 1,800 Unseen Runs |
-| **California Housing Valuation** | [**Live Valuation Engine ↗**](https://kartikeya-rana-2004.github.io/House-Price-prediction-model/) | Scikit-Learn, Random Forest Regressor, Geospatial Clustering | **$R^2 = 0.824$**, 10-Fold CV, Sub-5ms Response Latency |
+| Area | Tools |
+| :--- | :--- |
+| Languages | Python, SQL, Bash, Java, C++ |
+| Data processing | PySpark, Databricks, Delta Lake, dbt, Pandas, NumPy |
+| Databases | PostgreSQL, SQLite, Azure Synapse, AWS Athena |
+| Cloud and infrastructure | Azure Data Factory, ADLS Gen2, AWS S3, Lambda, SQS, EventBridge, Docker, GitHub Actions, Linux, Slurm |
 
----
-
-## ⚡ Core Technical Competencies
-
-```
-┌──────────────────────────────────┬────────────────────────────────────────────────────────┐
-│ DISCIPLINES & ARCHITECTURE       │ TECHNOLOGIES & TOOLS                                   │
-├──────────────────────────────────┼────────────────────────────────────────────────────────┤
-│ Lakehouse & Distributed Systems  │ Databricks, Apache Spark / PySpark, Delta Lake, dbt,   │
-│                                  │ Medallion Architecture (Bronze/Silver/Gold)            │
-├──────────────────────────────────┼────────────────────────────────────────────────────────┤
-│ Data Reliability & Engineering   │ Change Data Capture (CDC), Transactional Outbox,       │
-│                                  │ Idempotent Upserts, Dead-Letter Quarantine, Contracts  │
-├──────────────────────────────────┼────────────────────────────────────────────────────────┤
-│ Databases & Analytical Engines   │ PostgreSQL, SQLite WAL, Azure Synapse, AWS Athena,     │
-│                                  │ Dimensional Modeling (Star / Snowflake, SCD Type 2)    │
-├──────────────────────────────────┼────────────────────────────────────────────────────────┤
-│ Cloud & Supercomputing           │ Azure (ADF, ADLS Gen2), AWS (S3, Lambda, SQS, Events), │
-│                                  │ Docker, Linux/Unix, Git, GitHub Actions, Roar HPC      │
-├──────────────────────────────────┼────────────────────────────────────────────────────────┤
-│ Languages                        │ Python (Pandas, PySpark, NumPy), SQL, Bash, Java, C++  │
-└──────────────────────────────────┴────────────────────────────────────────────────────────┘
-```
-
----
-
-## 🏆 Selected Engineering Highlights & Impact
-
-- **Data Science Intern @ Fornax:** Reduced reporting turnaround by **60%** and saved **12 engineering hours/week** by automating 15+ production KPI pipelines and enforcing schema validation gates across 30+ distributed tables.
-- **Penn State Roar Supercomputer (HPC):** Scaled distributed clustering ($k=200$, 130 features, PCA reduction) across massive network scanner datasets; eliminated executor OOM bottlenecks via strategic RDD checkpointing and selective memory caching.
-- **Capstone Project Lead @ TrueCost:** Coordinated a 12,000-run HPC campaign on Roar clusters to train conformal token predictors for local LLM agents, achieving 95.33% calibrated budget guarantees across 1,800 unseen confirmation runs.
-
----
-
-## 📬 Let's Connect
-
-I am actively interviewing for **Full-Time Data Engineering, Lakehouse Engineering, and Distributed Systems roles starting January 2027** (Graduating December 2026).
-
-- 🌐 **Engineering Portfolio:** [kartikeya-rana-2004.github.io/engineering-portfolio](https://kartikeya-rana-2004.github.io/engineering-portfolio/)
-- 💼 **LinkedIn:** [linkedin.com/in/kartikeyarana2004](https://linkedin.com/in/kartikeyarana2004)
-- 📧 **Direct Email:** [kartikeyarana2004@gmail.com](mailto:kartikeyarana2004@gmail.com)
-- 📍 **Location:** State College, PA (Open to Relocation & Remote)
+I'm in State College, Pennsylvania, and open to moving or remote work.
