@@ -1,6 +1,6 @@
 # Hi, I'm Kartikeya Rana
 
-I'm a data engineer with a degree in Applied Data Science from Penn State. I graduated in December 2026 and can start full-time in January 2027.
+I'm a data engineer with a degree in Applied Data Science from Penn State. I graduated in December 2026 and I'm available full-time in spring 2027.
 
 **[See my work in your browser](https://kartikeya-rana-2004.github.io/engineering-portfolio/)** · [LinkedIn](https://linkedin.com/in/kartikeyarana2004) · [kartikeyarana2004@gmail.com](mailto:kartikeyarana2004@gmail.com)
 
@@ -16,7 +16,7 @@ I'm a data engineer with a degree in Applied Data Science from Penn State. I gra
 
 ## Experience
 
-- **Data Science Intern, Fornax:** automated more than 15 production KPI pipelines and added schema checks across more than 30 tables. Reporting got 60% faster and saved 12 engineering hours a week.
+- **Data Science Intern, Fornax:** automated more than 15 production KPI pipelines and added quality checks across more than 30 pipelines. Reporting got 60% faster and saved 12 engineering hours a week.
 - **Capstone project lead, TrueCost:** coordinated a 12,000-run experiment on Penn State's Roar supercomputer to predict token use by local AI agents.
 - **Cluster computing on Roar:** grouped network scanner data with PySpark (k = 200, 130 features, PCA), and fixed out-of-memory failures with checkpointing and selective caching.
 
