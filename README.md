@@ -1,6 +1,6 @@
 # Hi, I'm Kartikeya Rana
 
-I'm a data engineer finishing Applied Data Science at Penn State. I graduate in December 2026 and can start full-time in January 2027.
+I'm a data engineer with a degree in Applied Data Science from Penn State. I graduated in December 2026 and can start full-time in January 2027.
 
 **[See my work in your browser](https://kartikeya-rana-2004.github.io/engineering-portfolio/)** · [LinkedIn](https://linkedin.com/in/kartikeyarana2004) · [kartikeyarana2004@gmail.com](mailto:kartikeyarana2004@gmail.com)
 
