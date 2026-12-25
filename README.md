@@ -2,13 +2,13 @@
 
 I'm a data engineer with a degree in Applied Data Science from Penn State. I graduated in December 2026 and I'm available full-time in spring 2027.
 
-**[See my work in your browser](https://kartikeya-rana-2004.github.io/engineering-portfolio/)** · [LinkedIn](https://linkedin.com/in/kartikeyarana2004) · [kartikeyarana2004@gmail.com](mailto:kartikeyarana2004@gmail.com)
+**[See my work in your browser](https://kartikeya-rana.kartikeya-rana-portfolio.workers.dev/)** · [LinkedIn](https://linkedin.com/in/kartikeyarana2004) · [kartikeyarana2004@gmail.com](mailto:kartikeyarana2004@gmail.com)
 
 ## Projects
 
 | Project | What it does | Result |
 | :--- | :--- | :--- |
-| [Data engineering portfolio](https://kartikeya-rana-2004.github.io/engineering-portfolio/) ([code](https://github.com/Kartikeya-Rana-2004/engineering-portfolio)) | Five Python systems that handle repeated files, broken rows and crashes | Loaded 12,000 real New York City requests, rejected 2 bad ones, and changed nothing when the file was loaded again |
+| [Data engineering portfolio](https://kartikeya-rana.kartikeya-rana-portfolio.workers.dev/) ([code](https://github.com/Kartikeya-Rana-2004/engineering-portfolio)) | Five Python systems that handle repeated files, broken rows and crashes | Loaded 12,000 real New York City requests, rejected 2 bad ones, and changed nothing when the file was loaded again |
 | [TrueCost](https://kartikeya-rana-2004.github.io/TrueCost/) ([code](https://github.com/Kartikeya-Rana-2004/TrueCost)) | Predicts how many tokens an AI agent will use, and sets a budget before it runs | 95.33% of 1,800 test runs stayed within budget. Average miss: 324 tokens |
 | [California house prices](https://kartikeya-rana-2004.github.io/House-Price-prediction-model/) ([code](https://github.com/Kartikeya-Rana-2004/House-Price-prediction-model)) | Estimates 1990 house values with a model that runs in your browser | R² 0.83 on a 20% test split |
 | [AdventureWorks sales](https://kartikeya-rana-2004.github.io/Adventure-works-dataset-project/) ([code](https://github.com/Kartikeya-Rana-2004/Adventure-works-dataset-project)) | Data Factory, PySpark and dbt code, with a sales dashboard | $24.9M of sample sales across 25,164 orders |
